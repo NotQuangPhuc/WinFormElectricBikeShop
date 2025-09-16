@@ -1,0 +1,190 @@
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.exe.config
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.exe
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.pdb
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.AssemblyReference.cache
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.Properties.Resources.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.GenerateResource.cache
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.CoreCompileInputs.cache
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.exe
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.pdb
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\BusinessLogicLayer.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DataAccessLayer.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ValueObject.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DataAccessLayer.pdb
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ValueObject.pdb
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.CopyComplete
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.exe.licenses
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmMain.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.ResolveComReference.cache
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Core.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Drawing.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Data.Desktop.v22.2.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Data.v22.2.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Printing.v22.2.Core.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Sparkline.v22.2.Core.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Utils.v22.2.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.XtraEditors.v22.2.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Core.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Drawing.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmNhaCungCap.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.XtraLayout.v22.2.xml
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmThongTinXe.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmKhachHang.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmNhanVien.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmLogin.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmHoaDonBan.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmMainNV.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmQuenMatKhau.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\BusinessLogicLayer.pdb
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmThongKe.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\EnvDTE.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\stdole.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmHoaDonNhap.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmDoanhThu.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmDoiMatKhau.resources
+C:\Users\Quang Phúc\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmVaiNet.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.exe.config
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.exe
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DoAn1QuanLyCuaHangXeDapDien.pdb
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\BusinessLogicLayer.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DataAccessLayer.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ValueObject.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Core.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Drawing.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\EnvDTE.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\stdole.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\BusinessLogicLayer.pdb
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DataAccessLayer.pdb
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Data.Desktop.v22.2.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Data.v22.2.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Printing.v22.2.Core.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Sparkline.v22.2.Core.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Utils.v22.2.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.XtraEditors.v22.2.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.XtraLayout.v22.2.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ValueObject.pdb
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Core.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\DevExpress.Pdf.v22.2.Drawing.xml
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.AssemblyReference.cache
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.ResolveComReference.cache
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmDoanhThu.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmDoiMatKhau.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmHoaDonBan.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmHoaDonNhap.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmKhachHang.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmLogin.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmMain.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmMainNV.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmNhaCungCap.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmNhanVien.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmQuenMatKhau.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmThongKe.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmVaiNet.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.Properties.Resources.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.frmThongTinXe.resources
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.GenerateResource.cache
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.exe.licenses
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.CoreCompileInputs.cache
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.csproj.CopyComplete
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.exe
+C:\Users\Phucdoan\source\repos\DoAn1QuanLyCuaHangXeDapDien\DoAn1QuanLyCuaHangXeDapDien\obj\Debug\DoAn1QuanLyCuaHangXeDapDien.pdb
